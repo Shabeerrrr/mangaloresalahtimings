@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1768146335430",
+    "name": "Ehsaan masjid",
+    "location": "Vaslane",
+    "address": "",
+    "photo": "/uploads/1768146335414-889528141.jpeg",
+    "createdAt": "2026-01-11T15:45:35.430Z",
+    "updatedAt": "2026-01-11T15:45:35.430Z"
+  },
+  {
+    "id": "1768146392695",
+    "name": "unity prayer hall",
+    "location": "vaslane",
+    "address": "managluru,kankanady",
+    "photo": "/uploads/1768146392691-224742882.jpeg",
+    "createdAt": "2026-01-11T15:46:32.695Z",
+    "updatedAt": "2026-01-11T15:46:32.695Z"
+  },
+  {
+    "id": "1768146453132",
+    "name": "masjid Ali bin abi thalib",
+    "location": "karai",
+    "address": "salethur",
+    "photo": "/uploads/1768146453122-346778931.jpeg",
+    "createdAt": "2026-01-11T15:47:33.132Z",
+    "updatedAt": "2026-01-11T15:47:33.132Z"
+  },
+  {
+    "id": "1768146517414",
+    "name": "masjid munavvir",
+    "location": "kallapu",
+    "address": "thokkotu",
+    "photo": "/uploads/1768146517405-963552546.jpeg",
+    "createdAt": "2026-01-11T15:48:37.414Z",
+    "updatedAt": "2026-01-11T15:48:37.414Z"
+  },
+  {
+    "id": "1768146767313",
+    "name": "kkj",
+    "location": "ll",
+    "address": "",
+    "photo": "/uploads/1768146767303-637160427.jpeg",
+    "createdAt": "2026-01-11T15:52:47.313Z",
+    "updatedAt": "2026-01-11T15:52:47.314Z"
+  }
+]

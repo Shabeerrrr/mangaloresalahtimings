@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mangalore Masjid Salah Timings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🕌 Mangalore Masjid Salah & Azan Timings</h1>
+            <p class="subtitle">Share and view salah timings for local masjids</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Add Masjid Form -->
+            <section class="add-masjid-section">
+                <h2>Add New Masjid</h2>
+                <form id="masjidForm" enctype="multipart/form-data">
+                    <div class="form-group">
+                        <label for="name">Masjid Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g., Markaz Masjid">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Location *</label>
+                        <input type="text" id="location" name="location" required placeholder="e.g., Kankanady, Mangalore">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" rows="2" placeholder="Full address (optional)"></textarea>
+                    </div>
+
+                    <div class="photo-uploads">
+                        <h3>Upload Photo</h3>
+                        <div class="form-group">
+                            <label for="timingPhoto">Azan & Jamath Timing Photo</label>
+                            <input type="file" id="timingPhoto" name="timingPhoto" accept="image/*">
+                            <small>Photo of azan and jamath timing board from masjid</small>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Add Masjid</button>
+                </form>
+            </section>
+
+            <!-- Masjids List -->
+            <section class="masjids-section">
+                <h2>Masjids List</h2>
+                <div class="masjid-search">
+                    <input type="text" id="masjidSearch" placeholder="Search masjids by name, location, address...">
+                </div>
+                <div id="masjidsList" class="masjids-grid">
+                    <p class="loading">Loading masjids...</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Full Screen Update Modal -->
+    <div id="updateModal" class="modal fullscreen-modal">
+        <div class="modal-content fullscreen-content">
+            <span class="close" onclick="document.getElementById('updateModal').style.display='none'; document.body.style.overflow='auto';">&times;</span>
+            <div class="fullscreen-header">
+                <h2 id="updateMasjidName" class="update-masjid-title"></h2>
+                <p id="updateMasjidLocation" class="update-masjid-location"></p>
+            </div>
+            
+            <div class="fullscreen-body">
+                <div class="current-photo-section">
+                    <h3>Current Photo</h3>
+                    <div id="currentPhotoContainer" class="current-photo-container">
+                        <img id="currentPhoto" src="" alt="Current timing photo" style="display:none;">
+                        <p id="noPhotoMessage" style="display:none; color: #888; padding: 40px; text-align: center; font-size: 1.1em;">No photo uploaded yet</p>
+                    </div>
+                </div>
+                
+                <div class="update-photo-section">
+                    <h3>Update Photo</h3>
+                    <form id="updateForm" enctype="multipart/form-data">
+                        <input type="hidden" id="updateMasjidId" name="masjidId">
+                        <div class="form-group">
+                            <label for="updateTimingPhoto">Upload New Timing Photo *</label>
+                            <input type="file" id="updateTimingPhoto" name="timingPhoto" accept="image/*" required>
+                            <small>Select new photo of azan and jamath timing board</small>
+                        </div>
+                        <button type="submit" class="btn-primary">Update Photo</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
